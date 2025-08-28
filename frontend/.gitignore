@@ -1,0 +1,13 @@
+# Node
+frontend/node_modules/
+
+# Python
+backend/__pycache__/
+*.pyc
+
+# Env
+backend/.env
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+/* //File: src/components/Form.css */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.label {
+  font-weight: bold;
+  color: #34495e;
+}
+.input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.button {
+  background: #2ecc71;
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.button:hover {
+  background: #27ae60;
+}
